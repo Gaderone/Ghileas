@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Casate di Ghileas</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=IM+Fell+English:ital@0;1&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+--bg: #1a1712; /* fondo scuro "legno" */
+--paper: #f4ead2; /* pergamena */
+--ink: #312a1e; /* inchiostro scuro */
+--accent: #8b5a2b; /* bronzo */
+--gild: #d6b980; /* doratura */
+--crimson: #7a1f1f; /* rosso cupo */
+}
+
+
+html, body { height: 100%; }
+body {
+margin: 0;
+background:
+radial-gradient(1200px 800px at 10% 5%, #241f17 0%, #14110d 60%) no-repeat,
+var(--bg);
+color: var(--ink);
+font-family: "Crimson Pro", Georgia, serif;
+line-height: 1.6;
+}
+
+
+.wrap {
+max-width: 1000px;
+margin: 0 auto;
+padding: 2.5rem 1rem 5rem;
+}
+
+
+/* ——— Banner ——— */
+.banner {
+position: relative;
+margin: 1rem auto 2rem;
+padding: 2rem 1.25rem;
+background: linear-gradient(180deg, rgba(214,185,128,0.08), rgba(214,185,128,0.02)), var(--paper);
+border: 2px solid rgba(139,90,43,0.5);
+border-radius: 18px;
+box-shadow: 0 10px 40px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.5);
+overflow: hidden;
+}
+.banner:before, .banner:after {
+content: "";
+position: absolute;
+inset: 0;
+pointer-events: none;
+background:
+repeating-linear-gradient(90deg, transparent, transparent 14px, rgba(0,0,0,0.03) 14px, rgba(0,0,0,0.03) 15px),
+radial-gradient(ellipse at top, rgba(0,0,0,0.06), transparent 50%);
+mix-blend-mode: multiply;
+}
+.title {
+font-family: Cinzel, serif;
+font-weight: 800;
+letter-spacing: 0.06em;
+text-align: center;
+font-size: clamp(1.8rem, 4.4vw, 3rem);
+color: #2b2419;
+text-shadow: 0 1px 0 #fff;
+}
+.subtitle {
+text-align: center;
+margin: .25rem 0 0;
+font-family: "IM Fell English", serif;
+font-style: italic;
+color: #563f2a;
+}
+
+
+/* ——— Menù/TOC ——— */
+.toc {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: .75rem;
+margin: 1.25rem 0 0;
+</html>
